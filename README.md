@@ -1,4 +1,5 @@
-## Hola 👋
+## Hola a todos
+Me interesa el área de mecatrónica porque combina la mecánica, la electrónica y la programación para crear sistemas inteligentes. Me motiva aprender y entender cómo funcionan las máquinas y los sistemas automatizados, así como desarrollar soluciones tecnológicas para diferentes problemas. En el futuro me gustaría convertirme en ingeniero y participar en la creación de innovaciones y proyectos que ayuden a mejorar los procesos y la vida de las personas
 
 <!--
 **albertomc3434-web/albertomc3434-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
